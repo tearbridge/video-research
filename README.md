@@ -1,5 +1,7 @@
 # Video Research
 
+[![License MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 按时间点整理视频画面、字幕、讲解和评论，适用于课程、访谈、产品评测、软件演示和创作分析。可以作为 Codex Skill 使用，也可以直接运行 Python 脚本。
 
 例如，讲师在哪一段解释了这个概念？评测里的两组数据用的是同一套设置吗？作者有没有在评论里更正视频里的说法？
@@ -21,7 +23,7 @@
 以 Linux 和 Python 3.11+ 为例。先准备 Git、FFmpeg 和 ffprobe。只看本地视频并关闭语音识别时，无需登录或下载模型。
 
 ```bash
-git clone --branch v0.3.0 https://github.com/tearbridge/video-research.git "$HOME/.codex/skills/video-research"
+git clone --branch v0.3.1 https://github.com/tearbridge/video-research.git "$HOME/.codex/skills/video-research"
 cd "$HOME/.codex/skills/video-research"
 python3 -B scripts/research.py --help
 ```
@@ -66,3 +68,7 @@ python3 -B -m unittest discover -s tests -v
 离线测试使用合成评论和测试视频。未安装 FFmpeg 或 ffprobe 时会跳过视频相关用例。
 
 [Skill 工作流程](SKILL.md) · [配置与扫码登录](references/runtime.md) · [第三方来源和许可声明](references/third-party.md)
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。第三方代码的署名与许可见[第三方声明](references/third-party.md)。外部依赖、模型和所研究的视频等内容各自适用其原有许可或使用条款。
