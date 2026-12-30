@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频研究"
+  short_description: "从 B 站与本地视频提取关键帧、作者回复和带时间戳的研究笔记"
+  default_prompt: "用 $video-research 分析这段视频，按时间点整理画面证据、作者回复和待核实的说法。"
